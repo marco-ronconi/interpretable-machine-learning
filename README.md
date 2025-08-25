@@ -1,4 +1,5 @@
 # ML4H Project 2
+Interpretable and Explainable Classification for Medical Data, using methods such as Logistic Lasso Regression, SHAP, Neural Additive Models, Integrated Gradients and GradCAM.
 *Authors: Tommaso Nanni, Marco Ronconi, Lorenzo Venturoli*
 ## General Setup
 To run this project, the default ml4h environment for project 2 was used. No additional libraries are required. To execute the code, unzip the project in the same folder where the ml4h_data directory is contained.
